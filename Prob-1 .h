@@ -1,3 +1,4 @@
+#include<string>
 class Name {
 private:
     string firstName;
@@ -6,6 +7,7 @@ private:
 
 public:
     Name();
+   void print();
 
     Name(const string& first, char middle, const string& last);
     Name(const string& first, const string& middle, const string& last);
@@ -13,5 +15,5 @@ public:
     Name& operator=(const Name& other);
 
     ~Name();
-    void print() const;
-}
+ print() const;
+};
